@@ -29,11 +29,4 @@ Tablero Kanban desarrollado en Django con autenticación, CRUD completo y diseñ
 - **Control de versiones:** Git & GitHub  
 - **Diseño/UI:** Figma (básico)
 
----
 
-## 🖼️ Banner
-![Banner](https://picsum.photos/1200/300?random=1)
-
----
-
-## 📂 Estructura de este portafolio
